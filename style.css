@@ -1,0 +1,114 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#6d8eb6;
+    color:white;
+    line-height:1.6;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+nav ul{
+    list-style:none;
+}
+
+nav ul li{
+    display:inline-block;
+    margin:10px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:20px;
+}
+
+section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+#home img{
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    border:8px solid #9bc6ff;
+    margin-bottom:20px;
+}
+
+#home h2{
+    font-size:3rem;
+}
+
+#home h3{
+    color:#cfe4ff;
+    font-size:2rem;
+    margin:15px 0;
+}
+
+#home p{
+    max-width:600px;
+    margin:auto;
+    font-size:22px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#6fb0ff;
+    color:white;
+    padding:12px 30px;
+    border-radius:8px;
+    text-decoration:none;
+}
+
+#about,
+#skills,
+#projects,
+#contact{
+    background:white;
+    color:#333;
+    margin:20px;
+    border-radius:10px;
+}
+
+#skills ul{
+    list-style:none;
+}
+
+#skills li{
+    padding:10px;
+}
+
+.project-card{
+    background:#f2f2f2;
+    margin:15px auto;
+    padding:20px;
+    max-width:500px;
+    border-radius:10px;
+}
+
+.contact-info{
+    max-width:600px;
+    margin:auto;
+    text-align:left;
+    font-size:20px;
+    line-height:2;
+}
+
+.contact-info p{
+    margin:10px 0;
+}
